@@ -1,0 +1,226 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f8eeee">
+    <title>Para uma Dama Especial ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="tela-presente">
+        <div class="presente-conteudo">
+            <span class="presente-coracao">♡</span>
+            <h1>Para uma Dama Especial</h1>
+            <p>Preparei uma pequena surpresa para você...</p>
+
+            <button id="abrir-presente">
+                <span>🎁</span>
+                Abrir meu presente
+            </button>
+
+            <small>Feito com carinho, especialmente para você.</small>
+        </div>
+    </div>
+
+    <main id="site-principal">
+
+        <header class="cabecalho">
+            <a href="#inicio" class="logo">Para uma Dama <span>♡</span></a>
+
+            <button id="menu-mobile" aria-label="Abrir menu">☰</button>
+
+            <nav class="navegacao">
+                <a href="#inicio">Início</a>
+                <a href="#historia">Nossa história</a>
+                <a href="#galeria">Memórias</a>
+                <a href="#cartinhas">Cartinhas</a>
+                <a href="#nosso-tempo">Nosso tempo</a>
+            </nav>
+        </header>
+
+        <section id="inicio" class="secao inicio">
+            <div class="inicio-texto">
+                <span class="subtitulo">Um cantinho feito para você</span>
+
+                <h1>Para a minha <span>Dama Especial</span></h1>
+
+                <p>
+                    Algumas pessoas tornam a vida mais bonita simplesmente
+                    por existirem. Você é uma delas.
+                </p>
+
+                <a href="#historia" class="botao-principal">
+                    Descobrir nossa história ♡
+                </a>
+            </div>
+
+            <div class="inicio-imagem">
+                <img src="Images/foto.webp" alt="Nossa foto especial">
+                <span class="decoracao-coracao">♡</span>
+            </div>
+        </section>
+
+        <section id="historia" class="secao historia">
+            <div class="titulo-secao">
+                <span class="subtitulo">Onde tudo começou</span>
+                <h2>Nossa história</h2>
+            </div>
+
+            <div class="historia-conteudo">
+                <div class="historia-imagem">
+                    <img src="WhatsApp Image 2026-12-01 at 14.17.29.jpeg" alt="Uma lembrança nossa">
+                </div>
+
+                <div class="historia-texto">
+                    <h3>13 de abril de 2026</h3>
+
+                    <p>
+                        Foi nesse dia especial que começou.
+                    </p>
+
+                    <p>
+                        Não sei exatamente quantas páginas essa história terá,
+                        mas espero que sejam muitas. Cada momento ao seu lado
+                        merece ser lembrado.
+                    </p>
+
+                    <p class="assinatura">Com carinho, para você. ♡</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="galeria" class="secao galeria">
+            <div class="titulo-secao">
+                <span class="subtitulo">Os momentos mais lindos são ao seu lado</span>
+                <h2>Fotos da minha princesa ♡</h2>
+            </div>
+
+            <div class="galeria-grade">
+                <button class="foto-item" data-foto="assets/fotos/foto1.jpg">
+                    <img src="WhatsApp Image 2026-12-01 at 14.10.22.jpeg" alt="Minha princesa">
+                </button>
+
+                <button class="foto-item" data-foto="assets/fotos/foto2.jpg">
+                    <img src="WhatsApp Image 2026-12-01 at 14.15.17.jpeg" alt="Minha princesa">
+                </button>
+
+                <button class="foto-item" data-foto="assets/fotos/foto3.jpg">
+                    <img src="WhatsApp Image 2026-12-01 at 14.16.42.jpeg" alt="Minha princesa">
+                </button>
+            </div>
+
+            <div id="visualizador-foto" class="visualizador">
+                <button id="fechar-foto" aria-label="Fechar imagem">×</button>
+                <img id="foto-ampliada" src="" alt="Fotografia ampliada">
+            </div>
+        </section>
+
+        <section id="cartinhas" class="secao cartinhas">
+            <div class="titulo-secao">
+                <span class="subtitulo">Abra quando quiser</span>
+                <h2>Pequenas cartinhas</h2>
+                <p>Algumas palavras guardadas especialmente para você.</p>
+            </div>
+
+            <div class="cartinhas-grade">
+
+                <button class="cartinha-card" data-carta="0">
+                    <span>💌</span>
+                    <h3>Uma mensagem para você</h3>
+                    <small>Clique para abrir</small>
+                </button>
+
+                <button class="cartinha-card" data-carta="1">
+                    <span>💗</span>
+                    <h3>Quando sentir saudade</h3>
+                    <small>Clique para abrir</small>
+                </button>
+
+                <button class="cartinha-card" data-carta="2">
+                    <span>🌷</span>
+                    <h3>Um lembrete especial</h3>
+                    <small>Clique para abrir</small>
+                </button>
+
+            </div>
+        </section>
+
+        <section id="nosso-tempo" class="secao nosso-tempo">
+            <div class="titulo-secao">
+                <span class="subtitulo">Desde 13 de abril de 2026</span>
+                <h2>Nosso tempo juntos</h2>
+                <p>O tempo passa, mas cada segundo tem seu valor.</p>
+            </div>
+
+            <div class="contador">
+                <div class="contador-item">
+                    <strong id="dias">0</strong>
+                    <span>Dias</span>
+                </div>
+
+                <div class="contador-item">
+                    <strong id="horas">0</strong>
+                    <span>Horas</span>
+                </div>
+
+                <div class="contador-item">
+                    <strong id="minutos">0</strong>
+                    <span>Minutos</span>
+                </div>
+
+                <div class="contador-item">
+                    <strong id="segundos">0</strong>
+                    <span>Segundos</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="surpresa" class="secao surpresa">
+            <span class="surpresa-coracao">♡</span>
+            <span class="subtitulo">Uma última coisinha...</span>
+            <h2>Tenho algo para te dizer</h2>
+            <p>Existe uma surpresa esperando por você.</p>
+
+            <button id="abrir-surpresa" class="botao-principal">
+                Descobrir surpresa ♡
+            </button>
+
+            <div id="mensagem-surpresa">
+                <h3>Você é muito especial! ❤️</h3>
+                <p>
+                    Obrigado por fazer parte da minha vida.
+                    Espero que este pequeno cantinho consiga demonstrar
+                    pelo menos um pouquinho do carinho que sinto por você, EU TE AMO MUITO!
+                </p>
+            </div>
+        </section>
+
+        <footer class="rodape">
+            <p>Feito com muito carinho para uma Dama Especial.</p>
+            <span>13.04.2026 ♡</span>
+        </footer>
+
+    </main>
+
+    <div id="modal-cartinha" class="modal">
+        <div class="modal-conteudo">
+            <button id="fechar-cartinha" class="fechar-modal" aria-label="Fechar">×</button>
+            <span class="modal-coracao">♡</span>
+            <h2 id="titulo-cartinha"></h2>
+            <p id="texto-cartinha"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="contador.js"></script>
+    <script src="galeria.js"></script>
+    <script src="surpresas.js"></script>
+
+</body>
+</html>
